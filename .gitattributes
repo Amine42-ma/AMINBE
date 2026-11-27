@@ -1,0 +1,8 @@
+# Normalize line endings for text files
+* text=auto
+
+# Never touch binary files (the signing key must stay byte-for-byte intact)
+*.jks binary
+*.png binary
+*.jpg binary
+*.webp binary
